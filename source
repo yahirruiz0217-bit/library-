@@ -976,4 +976,3 @@ function Library:Window(cfg)
 end
  
 return Library
- end
